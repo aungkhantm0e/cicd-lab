@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "typecheck": "tsc --noEmit",
-    "test": "node --i mport tsx --test test/app.test.ts",
+    "test": "node --import tsx --test test/app.test.ts",
     "build": "tsc",
     "start": "node dist/server.js",
     "verify": "npm run typecheck && npm test && npm run build"
